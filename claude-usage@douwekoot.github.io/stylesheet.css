@@ -1,0 +1,62 @@
+/* Design tokens (St has no CSS variables, so they live here):
+   radius   lg 20px (panel), sm 6px (bars, buttons)
+   space    4 / 8 / 12 / 16px
+   type     heading 15px/700, title 13px/600, pct 13px/700 tabular, sub 11.5px/400
+   accent   ok #8cd9ff, warn #ffbf59, crit #ff6b6b
+   glass    fill rgba(255,255,255,.10), rim rgba(255,255,255,.28), shine rgba(255,255,255,.18) */
+
+.claude-usage-panel { spacing: 4px; }
+.claude-usage-ring { width: 14px; height: 14px; }
+.claude-usage-panel-label { font-weight: 600; font-feature-settings: "tnum"; }
+
+/* Liquid glass: the Shell.BlurEffect blurs what's behind, these layers add tint, rim and top shine. */
+.claude-usage-glass {
+    background-color: rgba(28, 30, 38, 0.38);
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(255, 255, 255, 0.16);
+    background-gradient-end: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 20px;
+    box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.35), 0 8px 24px 0 rgba(0, 0, 0, 0.30);
+    padding: 4px;
+}
+
+.claude-usage-item, .claude-usage-item:hover, .claude-usage-item:active {
+    background: none;
+    padding: 0;
+}
+
+.claude-usage-card { spacing: 16px; padding: 16px; color: #fff; }
+.claude-usage-heading { font-size: 15px; font-weight: 700; }
+
+.claude-usage-meter { spacing: 8px; }
+.claude-usage-title { font-size: 13px; font-weight: 600; }
+.claude-usage-pct { font-size: 13px; font-weight: 700; font-feature-settings: "tnum"; }
+.claude-usage-sub { font-size: 11.5px; color: rgba(255, 255, 255, 0.68); }
+.claude-usage-breakdown { width: 248px; }
+
+.claude-usage-track {
+    height: 6px;
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.14);
+    box-shadow: inset 0 1px 1px 0 rgba(0, 0, 0, 0.25);
+}
+.claude-usage-fill { height: 6px; border-radius: 6px; background-color: #8cd9ff; }
+.claude-usage-fill.warn { background-color: #ffbf59; }
+.claude-usage-fill.crit { background-color: #ff6b6b; }
+
+.claude-usage-footer { spacing: 8px; }
+.claude-usage-btn {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #fff;
+    padding: 4px 12px;
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    transition-duration: 150ms;
+}
+.claude-usage-btn:hover { background-color: rgba(255, 255, 255, 0.22); }
+.claude-usage-btn:active { background-color: rgba(255, 255, 255, 0.08); }
+.claude-usage-btn:focus { border-color: rgba(140, 217, 255, 0.8); }
+.claude-usage-btn:insensitive { color: rgba(255, 255, 255, 0.5); }
