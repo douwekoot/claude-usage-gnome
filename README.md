@@ -1,8 +1,8 @@
 # Claude Usage for GNOME
 
-A GNOME Shell extension that shows your Claude plan usage in the top bar: a ring with your current session percentage, and a frosted glass dropdown with session and weekly limits, reset times and the weekly split by product.
+Personal GNOME Shell extension showing Claude plan usage in the top bar.
 
-It reads the login Claude Code stores in `~/.claude/.credentials.json` and asks Anthropic's usage endpoint every 5 minutes. It never refreshes the token itself; if the login expires, run `claude` once.
+Reads the login Claude Code stores in `~/.claude/.credentials.json` & asks Anthropic's usage endpoint every 5 minutes. Never refreshes the token, updates when Claude Code is open.
 
 Requires GNOME Shell 50 and a signed-in Claude Code install.
 
@@ -22,4 +22,4 @@ Log out and back in (Wayland only loads new extensions at login).
 cd claude-usage@douwekoot.github.io && gjs -m test.js
 ```
 
-The usage endpoint is undocumented and may change.
+Usage endpoint is undocumented and prone to change.
