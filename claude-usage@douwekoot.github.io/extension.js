@@ -62,7 +62,7 @@ class Ring extends St.DrawingArea {
 });
 
 function meter(title) {
-    const box = new St.BoxLayout({vertical: true, style_class: 'claude-usage-meter'});
+    const box = new St.BoxLayout({orientation: Clutter.Orientation.VERTICAL, style_class: 'claude-usage-meter'});
     const head = new St.BoxLayout();
     head.add_child(new St.Label({text: title, style_class: 'claude-usage-title', x_expand: true}));
     const pct = new St.Label({text: '–', style_class: 'claude-usage-pct'});
@@ -111,7 +111,7 @@ class Indicator extends PanelMenu.Button {
         // BoxPointer paints offscreen by default, which leaves the background blur nothing to sample.
         this.menu.actor.offscreen_redirect = Clutter.OffscreenRedirect.AUTOMATIC_FOR_OPACITY;
 
-        const card = new St.BoxLayout({vertical: true, style_class: 'claude-usage-card'});
+        const card = new St.BoxLayout({orientation: Clutter.Orientation.VERTICAL, style_class: 'claude-usage-card'});
         card.add_child(new St.Label({text: 'Claude usage', style_class: 'claude-usage-heading'}));
         this._sessionMeter = meter('Current session');
         this._weeklyMeter = meter('This week');

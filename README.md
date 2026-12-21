@@ -4,7 +4,7 @@ Personal GNOME Shell extension showing Claude plan usage in the top bar.
 
 Reads the login Claude Code stores in `~/.claude/.credentials.json` & asks Anthropic's usage endpoint every 5 minutes. Never refreshes the token, updates when Claude Code is open.
 
-Requires GNOME Shell 50 and a signed-in Claude Code install.
+Requires GNOME Shell 50 or 51 (Fedora 45) and a signed-in Claude Code install.
 
 ## Install
 
